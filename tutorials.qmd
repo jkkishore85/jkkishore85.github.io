@@ -1,5 +1,6 @@
 ---
 title: "Tutorials"
+description: "Tutorials by Kishore Kumar Jagadeesan on R, Quarto, interactive maps and data visualisation."
 listing: 
   contents: tutorials
   feed: true

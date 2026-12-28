@@ -1,5 +1,6 @@
 ---
 title: "My Projects"
+description: "Open research tools and projects by Kishore Kumar Jagadeesan, including PERK, PrAna and MALDIViz — R and R/Shiny applications for environmental monitoring, prescribing data and mass spectrometry."
 listing: 
   contents: projects # all Quarto docs in the `posts` directory will be included on your listing page
   type: grid # or `default` or `table`; each type has its own set of yaml options to include

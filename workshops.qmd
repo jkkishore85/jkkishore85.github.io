@@ -1,5 +1,6 @@
 ---
 title: "Talks & Workshops"
+description: "Talks and workshops by Kishore Kumar Jagadeesan on data analysis and visualisation in R."
 listing: 
   contents: workshops # all Quarto docs in the `posts` directory will be included on your listing page
   type: grid # or `default` or `table`; each type has its own set of yaml options to include

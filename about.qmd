@@ -1,5 +1,6 @@
 ---
 title: "About Me"
+description: "About Kishore Kumar Jagadeesan — Data Manager for Continuous Water Quality Monitoring at Thames Water, previously Postdoctoral Research Associate at the University of Bath; analytical chemistry, wastewater-based epidemiology and open research tools."
 about:
   template: trestles
   image: images/kishore_round.png
@@ -36,6 +37,17 @@ At Thames Water, I work on continuous water quality monitoring data — how it i
 
 Alongside my industry role, I continue to collaborate with the academic community on wastewater-based epidemiology and open tools for environmental and public health research.
 
+## Achievements
+
+- **GW4 Open Research Prize 2025** — shortlisted runner-up (Widening Reach) for PERK, the open tool to predict and visualise pharmaceutical concentrations and environmental risk.
+- Featured in a University of Bath case study on [building open-access tools to monitor pharmaceuticals' impact in aquatic environments](https://www.bath.ac.uk/case-studies/building-open-access-tools-to-monitor-pharmaceuticals-impact-in-the-aquatic-environments/).
+- Developer of open R research tools, including **PERK** (available on CRAN) and **PrAna**, for analysing NHS primary care prescribing data.
+- 31 peer-reviewed publications across wastewater-based epidemiology, environmental monitoring and analytical chemistry. [See publications](publications.qmd)
+
+## Skills & tools
+
+R and R/Shiny · mass spectrometry · wastewater-based epidemiology · data visualisation · data governance · environmental monitoring
+
 ## Interests
 
  * Analytical Chemistry
@@ -71,3 +83,7 @@ University of Madras | Chennai, India
 
 Bachelor of Science, BSc, Chemistry | 2003 - 2006
 PSG College of Arts and Science | Coimbatore, India
+
+## Get in touch
+
+I'm always happy to connect about water quality monitoring, wastewater-based epidemiology, open research tools and data visualisation. You can reach me by [email](mailto:jkkishore85@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/jkishore/).
