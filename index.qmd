@@ -1,5 +1,6 @@
 ---
-title: ""
+title: "Home"
+description: "Kishore Kumar Jagadeesan — analytical chemist and data scientist working on continuous water quality monitoring at Thames Water, previously wastewater-based epidemiology research at the University of Bath."
 image: images/kishore_round.png
 toc: false
 about:
@@ -25,3 +26,12 @@ about:
 Hello! I’m Kishore Kumar Jagadeesan, an analytical chemist and data scientist with 15+ years of experience bridging laboratory science, environmental monitoring and data. I currently work as Data Manager for Continuous Water Quality Monitoring at Thames Water, where I focus on water quality data, environmental monitoring and making complex data understandable and useful. Previously, I was a Postdoctoral Research Associate at the University of Bath, researching wastewater-based epidemiology, pharmaceuticals in the environment and open research tools for public health. Feel free to explore my website to learn more!
 
 [ORCID: 0000-0003-0916-256X](https://orcid.org/0000-0003-0916-256X)
+
+## Highlights
+
+- **31 peer-reviewed publications** on wastewater-based epidemiology, environmental monitoring and pharmaceuticals in the environment. [See publications](publications.qmd)
+- **PERK**, an open R/Shiny tool to predict and visualise pharmaceutical concentrations and environmental risk — shortlisted runner-up (Widening Reach) in the GW4 Open Research Prize 2025.
+- **Latest first-author paper:** "Demographic-Driven Wastewater-Based Epidemiology: Refining Population Estimates for Enhanced Chemical Monitoring", *Environmental Science & Technology*, 2025. <https://doi.org/10.1021/acs.est.5c08178>
+- **Current role:** Data Manager, Continuous Water Quality Monitoring at Thames Water.
+
+[Publications](publications.qmd){.btn .btn-primary} [Projects](projects.qmd){.btn .btn-outline-primary} [About](about.qmd){.btn .btn-outline-primary}
