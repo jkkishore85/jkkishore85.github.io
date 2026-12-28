@@ -4,7 +4,7 @@ project:
 
 website:
   title: "Kishore Kumar Jagadeesan"
-  site-url: jkkishore85.github.io
+  site-url: https://jkkishore85.github.io
   repo-url: https://github.com/jkkishore85/jkkishore85.github.io
   repo-actions: [edit, issue]
   twitter-card:
@@ -40,9 +40,9 @@ website:
         text: Tutorials
       - href: publications.qmd
         text: Publications
-  page-footer: 
+  page-footer:
     background: light
-    left: © Copyright 2024, Kishore Kumar Jagadeesan
+    left: © Copyright 2024–2026, Kishore Kumar Jagadeesan
     right: This website made using [Quarto®](https://quarto.org/) with ❤️, by [Kishore Kumar Jagadeesan](https://github.com/jkkishore85/){target=_blank}
 
 format:
@@ -79,4 +79,3 @@ format:
       mastodon: false
 
 editor: visual
-
