@@ -2,7 +2,7 @@
 title: ""
 image: images/kishore_round.png
 toc: false
-about: 
+about:
   template: jolla
   image-shape: round
   image-width: 14em
@@ -22,4 +22,6 @@ about:
 
 <!-- ::: {.small-text} -->
 
-Hello! I’m Kishore Kumar Jagadeesan, a Research Associate with a passion for environmental science, water quality, and public health. Currently, I’m \@ the [University of Bath](https://researchportal.bath.ac.uk/en/persons/kishore-jagadeesan) , where I excel in creating research tools for statistical analysis and data visualization across diverse disciplines. Feel free to explore my website to learn more!
+Hello! I’m Kishore Kumar Jagadeesan, a Postdoctoral Research Associate with a passion for environmental science, water quality, and public health. Currently, I’m \@ the [University of Bath](https://researchportal.bath.ac.uk/en/persons/kishore-jagadeesan) , where I excel in creating research tools for statistical analysis and data visualization across diverse disciplines. Feel free to explore my website to learn more!
+
+[ORCID: 0000-0003-0916-256X](https://orcid.org/0000-0003-0916-256X)

@@ -3,11 +3,11 @@ layout: post
 title: "PERK"
 description: |
   Advanced Predictive Tool for Environmental Risk Assessment
-author: 
+author:
   - name: "Kishore Kumar Jagadeesan"
     orcid: 0000-0003-0916-256X
 date: 2023-02-21
-format: 
+format:
   html:
     toc: true
     toc-depth: 2
@@ -32,3 +32,9 @@ The tool uses prescription data from PrAna, an R package to calculate and visual
 PERK is easy to install and use. With just a few commands, users can install it and begin using it. For an introduction to the package, step-by-step instructions on getting started, and more information on the different ways you can use the package, users can refer to the [PERK-Walkthrough tutorial](https://perk.bath.ac.uk/articles/PERK-Walkthrough.html).
 
 This work is a part of the Wastewater Fingerprinting for Public Health Assessment (ENTRUST) project funded by Wessex Water and EPSRC IAA (grant no. EP/R51164X/1). If the package helps you with your work in any way that justifies it, please cite the article published in Science of The Total Environment[@jagadeesan2023].
+
+## Recognition and recent work
+
+PERK was a shortlisted runner-up in the Widening Reach category of the [GW4 Open Research Prize 2025](https://gw4.ac.uk/news/gw4-open-research-prize-2025-winners-announced/), and is featured in a University of Bath case study on [building open-access tools to monitor pharmaceuticals' impact in aquatic environments](https://www.bath.ac.uk/case-studies/building-open-access-tools-to-monitor-pharmaceuticals-impact-in-the-aquatic-environments/).
+
+A catchment-scale application of PERK was published in *Water Research* in 2025: Jagadeesan, K. K., Proctor, K., Standerwick, R., Barden, R. & Kasprzyk-Hordern, B., 'Predicting pharmaceutical concentrations and assessing risks in the aquatic environment using PERK: A case study of a catchment area in South-West England', *Water Research*, vol. 268, 122643. <https://doi.org/10.1016/j.watres.2024.122643>

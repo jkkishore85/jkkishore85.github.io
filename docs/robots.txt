@@ -1,1 +1,1 @@
-Sitemap: jkkishore85.github.io/sitemap.xml
+Sitemap: https://jkkishore85.github.io/sitemap.xml
