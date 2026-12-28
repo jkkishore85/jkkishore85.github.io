@@ -6,15 +6,15 @@
       version="2.0">
 <channel>
 <title>Kishore Kumar Jagadeesan</title>
-<link>jkkishore85.github.io/tutorials.html</link>
-<atom:link href="jkkishore85.github.io/tutorials.xml" rel="self" type="application/rss+xml"/>
+<link>https://jkkishore85.github.io/tutorials.html</link>
+<atom:link href="https://jkkishore85.github.io/tutorials.xml" rel="self" type="application/rss+xml"/>
 <description></description>
 <generator>quarto-1.4.555</generator>
-<lastBuildDate>Tue, 16 Jul 2024 23:00:00 GMT</lastBuildDate>
+<lastBuildDate>Wed, 17 Jul 2024 00:00:00 GMT</lastBuildDate>
 <item>
   <title>Creating and Sharing a Self-Contained Quarto Document in SharePoint/Teams</title>
   <dc:creator>Kishore Kumar Jagadeesan</dc:creator>
-  <link>jkkishore85.github.io/tutorials/2024-07-17-quartotutorial-sharepoint-01/</link>
+  <link>https://jkkishore85.github.io/tutorials/2024-07-17-quartotutorial-sharepoint-01/</link>
   <description><![CDATA[ 
 
 
@@ -370,13 +370,13 @@ Self-Contained Quarto Document in SharePoint/Teams.”</span> July 17,
   <category>Quarto Tutorial</category>
   <category>Sharepoint</category>
   <category>Teams</category>
-  <guid>jkkishore85.github.io/tutorials/2024-07-17-quartotutorial-sharepoint-01/</guid>
-  <pubDate>Tue, 16 Jul 2024 23:00:00 GMT</pubDate>
+  <guid>https://jkkishore85.github.io/tutorials/2024-07-17-quartotutorial-sharepoint-01/</guid>
+  <pubDate>Wed, 17 Jul 2024 00:00:00 GMT</pubDate>
 </item>
 <item>
   <title>Creating Interactive Maps with R: A Beginner’s Guide Using ggplot2 and leaflet</title>
   <dc:creator>Kishore Kumar Jagadeesan</dc:creator>
-  <link>jkkishore85.github.io/tutorials/2024-07-11-rtutorial-map-01/</link>
+  <link>https://jkkishore85.github.io/tutorials/2024-07-11-rtutorial-map-01/</link>
   <description><![CDATA[ 
 
 
@@ -650,7 +650,7 @@ font-style: inherit;">"aliceblue"</span>))</span>
 <div class="cell-output-display">
 <div>
 <figure class="figure">
-<p><img src="jkkishore85.github.io/tutorials/2024-07-11-rtutorial-map-01/index_files/figure-html/ggplot_map01-1.png" class="img-fluid figure-img" width="672"></p>
+<p><img src="https://jkkishore85.github.io/tutorials/2024-07-11-rtutorial-map-01/index_files/figure-html/ggplot_map01-1.png" class="img-fluid figure-img" width="672"></p>
 </figure>
 </div>
 </div>
@@ -1025,7 +1025,7 @@ font-style: inherit;">"aliceblue"</span>))</span>
 <div class="cell-output-display">
 <div>
 <figure class="figure">
-<p><img src="jkkishore85.github.io/tutorials/2024-07-11-rtutorial-map-01/index_files/figure-html/ggplot_map02-1.png" class="img-fluid figure-img" width="672"></p>
+<p><img src="https://jkkishore85.github.io/tutorials/2024-07-11-rtutorial-map-01/index_files/figure-html/ggplot_map02-1.png" class="img-fluid figure-img" width="672"></p>
 </figure>
 </div>
 </div>
@@ -1562,7 +1562,7 @@ font-style: inherit;">"cm"</span>))</span>
 <div class="cell-output-display">
 <div>
 <figure class="figure">
-<p><img src="jkkishore85.github.io/tutorials/2024-07-11-rtutorial-map-01/index_files/figure-html/ggplot_map03-1.png" class="img-fluid figure-img" width="672"></p>
+<p><img src="https://jkkishore85.github.io/tutorials/2024-07-11-rtutorial-map-01/index_files/figure-html/ggplot_map03-1.png" class="img-fluid figure-img" width="672"></p>
 </figure>
 </div>
 </div>
@@ -1844,8 +1844,8 @@ R: A Beginner’s Guide Using Ggplot2 and Leaflet.”</span> July 11, 2024.
   <category>leaflet</category>
   <category>tidyverse</category>
   <category>environmental monitoring</category>
-  <guid>jkkishore85.github.io/tutorials/2024-07-11-rtutorial-map-01/</guid>
-  <pubDate>Wed, 10 Jul 2024 23:00:00 GMT</pubDate>
+  <guid>https://jkkishore85.github.io/tutorials/2024-07-11-rtutorial-map-01/</guid>
+  <pubDate>Thu, 11 Jul 2024 00:00:00 GMT</pubDate>
 </item>
 </channel>
 </rss>
