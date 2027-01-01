@@ -200,70 +200,63 @@
     "href": "about.html",
     "title": "About Me",
     "section": "",
-    "text": "Hello! I’m Kishore Jagadeesan, an analytical chemist and data scientist currently working as Data Manager for Continuous Water Quality Monitoring at Thames Water. Previously, I was a Postdoctoral Research Associate at the Department of Chemistry, University of Bath, UK. I’m passionate about the environment, water quality, and public health.\nMy work has primarily involved developing research tools for statistical analysis and visualization of massive datasets across many disciplines. I’m highly proficient in coding with R and HTML. One of my notable contributions is the development of PERK, an R/Shiny application tool that predicts and visualizes environmental concentration and risk using pharmaceutical prescription data collected at fine spatial resolution. PERK was a shortlisted runner-up in the Widening Reach category of the GW4 Open Research Prize 2025 and is featured in a University of Bath case study on building open-access tools to monitor pharmaceuticals’ impact in aquatic environments.\nI’m always excited to connect with others who share similar interests. I’m also open to discussions about R Shiny, mass spectrometry, data visualization, and wastewater epidemiology.\nFor more information on my past work and contributions, feel free to explore my website and my GitHub profile. Thank you for visiting!\nORCID: 0000-0003-0916-256X"
+    "text": "Hello! I’m Kishore Jagadeesan, an analytical chemist and data scientist currently working as Data Manager at Thames Water. Previously, I was a Postdoctoral Research Associate at the Department of Chemistry, University of Bath, UK. I’m passionate about the environment, water quality, and public health.\nMy work has primarily involved developing research tools for statistical analysis and visualization of massive datasets across many disciplines. I’m highly proficient in coding with R and HTML. One of my notable contributions is the development of PERK, an R/Shiny application tool that predicts and visualizes environmental concentration and risk using pharmaceutical prescription data collected at fine spatial resolution. PERK was a shortlisted runner-up in the Widening Reach category of the GW4 Open Research Prize 2025 and is featured in a University of Bath case study on building open-access tools to monitor pharmaceuticals’ impact in aquatic environments.\nI’m always excited to connect with others who share similar interests. I’m also open to discussions about R Shiny, mass spectrometry, data visualization, and wastewater epidemiology.\nFor more information on my past work and contributions, feel free to explore my website and my GitHub profile. Thank you for visiting!\nORCID: 0000-0003-0916-256X"
   },
   {
     "objectID": "about.html#about-me",
     "href": "about.html#about-me",
     "title": "About Me",
     "section": "",
-    "text": "Hello! I’m Kishore Jagadeesan, an analytical chemist and data scientist currently working as Data Manager for Continuous Water Quality Monitoring at Thames Water. Previously, I was a Postdoctoral Research Associate at the Department of Chemistry, University of Bath, UK. I’m passionate about the environment, water quality, and public health.\nMy work has primarily involved developing research tools for statistical analysis and visualization of massive datasets across many disciplines. I’m highly proficient in coding with R and HTML. One of my notable contributions is the development of PERK, an R/Shiny application tool that predicts and visualizes environmental concentration and risk using pharmaceutical prescription data collected at fine spatial resolution. PERK was a shortlisted runner-up in the Widening Reach category of the GW4 Open Research Prize 2025 and is featured in a University of Bath case study on building open-access tools to monitor pharmaceuticals’ impact in aquatic environments.\nI’m always excited to connect with others who share similar interests. I’m also open to discussions about R Shiny, mass spectrometry, data visualization, and wastewater epidemiology.\nFor more information on my past work and contributions, feel free to explore my website and my GitHub profile. Thank you for visiting!\nORCID: 0000-0003-0916-256X"
-  },
-  {
-    "objectID": "about.html#current-work",
-    "href": "about.html#current-work",
-    "title": "About Me",
-    "section": "2 Current work",
-    "text": "2 Current work\nAt Thames Water, I work on continuous water quality monitoring data — how it is collected, validated, governed and visualised — and on translating regulatory and technical requirements into reliable, transparent data products. My interests span environmental monitoring, data governance, data visualisation and digital transformation in the water sector.\nAlongside my industry role, I continue to collaborate with the academic community on wastewater-based epidemiology and open tools for environmental and public health research."
+    "text": "Hello! I’m Kishore Jagadeesan, an analytical chemist and data scientist currently working as Data Manager at Thames Water. Previously, I was a Postdoctoral Research Associate at the Department of Chemistry, University of Bath, UK. I’m passionate about the environment, water quality, and public health.\nMy work has primarily involved developing research tools for statistical analysis and visualization of massive datasets across many disciplines. I’m highly proficient in coding with R and HTML. One of my notable contributions is the development of PERK, an R/Shiny application tool that predicts and visualizes environmental concentration and risk using pharmaceutical prescription data collected at fine spatial resolution. PERK was a shortlisted runner-up in the Widening Reach category of the GW4 Open Research Prize 2025 and is featured in a University of Bath case study on building open-access tools to monitor pharmaceuticals’ impact in aquatic environments.\nI’m always excited to connect with others who share similar interests. I’m also open to discussions about R Shiny, mass spectrometry, data visualization, and wastewater epidemiology.\nFor more information on my past work and contributions, feel free to explore my website and my GitHub profile. Thank you for visiting!\nORCID: 0000-0003-0916-256X"
   },
   {
     "objectID": "about.html#achievements",
     "href": "about.html#achievements",
     "title": "About Me",
-    "section": "3 Achievements",
-    "text": "3 Achievements\n\nGW4 Open Research Prize 2025 — shortlisted runner-up (Widening Reach) for PERK, the open tool to predict and visualise pharmaceutical concentrations and environmental risk.\nFeatured in a University of Bath case study on building open-access tools to monitor pharmaceuticals’ impact in aquatic environments.\nDeveloper of open R research tools, including PERK (available on CRAN) and PrAna, for analysing NHS primary care prescribing data.\n31 peer-reviewed publications across wastewater-based epidemiology, environmental monitoring and analytical chemistry. See publications"
+    "section": "2 Achievements",
+    "text": "2 Achievements\n\nGW4 Open Research Prize 2025 — shortlisted runner-up (Widening Reach) for PERK, the open tool to predict and visualise pharmaceutical concentrations and environmental risk.\nFeatured in a University of Bath case study on building open-access tools to monitor pharmaceuticals’ impact in aquatic environments.\nDeveloper of open R research tools, including PERK (available on CRAN) and PrAna, for analysing NHS primary care prescribing data.\n31 peer-reviewed publications across wastewater-based epidemiology, environmental monitoring and analytical chemistry. See publications"
   },
   {
     "objectID": "about.html#skills-tools",
     "href": "about.html#skills-tools",
     "title": "About Me",
-    "section": "4 Skills & tools",
-    "text": "4 Skills & tools\nR and R/Shiny · mass spectrometry · wastewater-based epidemiology · data visualisation · data governance · environmental monitoring"
+    "section": "3 Skills & tools",
+    "text": "3 Skills & tools\nR and R/Shiny · mass spectrometry · wastewater-based epidemiology · data visualisation · data governance · environmental monitoring"
   },
   {
     "objectID": "about.html#interests",
     "href": "about.html#interests",
     "title": "About Me",
-    "section": "5 Interests",
-    "text": "5 Interests\n\nAnalytical Chemistry\nR programming\nPublic health\nEnvironmental Monitoring\nAI"
+    "section": "4 Interests",
+    "text": "4 Interests\n\nAnalytical Chemistry\nR programming\nPython programming\nPublic health\nEnvironmental Monitoring\nAI"
   },
   {
     "objectID": "about.html#experience",
     "href": "about.html#experience",
     "title": "About Me",
-    "section": "6 Experience",
-    "text": "6 Experience\nData Manager, Continuous Water Quality Monitoring | 2025 – Current Thames Water | UK\nPostdoctoral Research Associate | 2018 – 2025 University of Bath | Bath, UK\nMarie Curie Early Stage Researcher - PhD student | 2013 - 2017 Lund University | Lund, Sweden\nProject Assistant - Level II | 2011 - 2012 National Physical Laboratory | New Delhi, India\nJunior Executive (Production) | 2006 - 2008 Biocon | Bengaluru, India"
+    "section": "5 Experience",
+    "text": "5 Experience\nData Manager, Continuous Water Quality Monitoring | 2025 – Current Thames Water | UK\nPostdoctoral Research Associate | 2018 – 2025 University of Bath | Bath, UK\nMarie Curie Early Stage Researcher - PhD student | 2013 - 2017 Lund University | Lund, Sweden\nProject Assistant - Level II | 2011 - 2012 National Physical Laboratory | New Delhi, India\nJunior Executive (Production) | 2006 - 2008 Biocon | Bengaluru, India"
   },
   {
     "objectID": "about.html#education",
     "href": "about.html#education",
     "title": "About Me",
-    "section": "7 Education",
-    "text": "7 Education\nPhD, Biomedical Engineering | 2013 - 2017 Lund University | Lund, Sweden\nMaster of Science, MSc, Analytical Chemistry | 2008 - 2010 University of Madras | Chennai, India\nBachelor of Science, BSc, Chemistry | 2003 - 2006 PSG College of Arts and Science | Coimbatore, India"
+    "section": "6 Education",
+    "text": "6 Education\nPhD, Biomedical Engineering | 2013 - 2017 Lund University | Lund, Sweden\nMaster of Science, MSc, Analytical Chemistry | 2008 - 2010 University of Madras | Chennai, India\nBachelor of Science, BSc, Chemistry | 2003 - 2006 PSG College of Arts and Science | Coimbatore, India"
   },
   {
     "objectID": "about.html#get-in-touch",
     "href": "about.html#get-in-touch",
     "title": "About Me",
-    "section": "8 Get in touch",
-    "text": "8 Get in touch\nI’m always happy to connect about water quality monitoring, wastewater-based epidemiology, open research tools and data visualisation. You can reach me by email or on LinkedIn."
+    "section": "7 Get in touch",
+    "text": "7 Get in touch\nI’m always happy to connect about water quality monitoring, wastewater-based epidemiology, open research tools and data visualisation. You can reach me by email or on LinkedIn."
   },
   {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Home",
     "section": "",
-    "text": "Hello! I’m Kishore Kumar Jagadeesan, an analytical chemist and data scientist with 15+ years of experience bridging laboratory science, environmental monitoring and data. I currently work as Data Manager for Continuous Water Quality Monitoring at Thames Water, where I focus on water quality data, environmental monitoring and making complex data understandable and useful. Previously, I was a Postdoctoral Research Associate at the University of Bath, researching wastewater-based epidemiology, pharmaceuticals in the environment and open research tools for public health. Feel free to explore my website to learn more!\nORCID: 0000-0003-0916-256X"
+    "text": "Hello! I’m Kishore Kumar Jagadeesan, an analytical chemist and data scientist with 15+ years of experience bridging laboratory science, environmental monitoring and data. I currently work as Data Manager at Thames Water, where I focus on water quality data, environmental monitoring and making complex data understandable and useful. Previously, I was a Postdoctoral Research Associate at the University of Bath, researching wastewater-based epidemiology, pharmaceuticals in the environment and open research tools for public health. Feel free to explore my website to learn more!\nORCID: 0000-0003-0916-256X"
   },
   {
     "objectID": "index.html#highlights",
@@ -305,7 +298,7 @@
     "href": "tutorials.html",
     "title": "Tutorials",
     "section": "",
-    "text": "Order By\n       Default\n         \n          Title\n        \n         \n          Date - Oldest\n        \n         \n          Date - Newest\n        \n         \n          Author\n        \n         \n          Modified - Oldest\n        \n         \n          Modified - Newest\n        \n     \n  \n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\nCreating and Sharing a Self-Contained Quarto Document in SharePoint/Teams\n\n\n\n\n\n\nR\n\n\nR Tutorial\n\n\nQuarto\n\n\nQuarto Tutorial\n\n\nSharepoint\n\n\nTeams\n\n\n\n\n\n\n\n\n\nJul 17, 2024\n\n\nKishore Kumar Jagadeesan\n\n\n6 min\n\n\nDec 28, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nCreating Interactive Maps with R: A Beginner’s Guide Using ggplot2 and leaflet\n\n\n\n\n\n\nR\n\n\nR Tutorial\n\n\nMaps\n\n\nggplot\n\n\nleaflet\n\n\ntidyverse\n\n\nenvironmental monitoring\n\n\n\n\n\n\n\n\n\nJul 11, 2024\n\n\nKishore Kumar Jagadeesan\n\n\n13 min\n\n\nDec 28, 2026\n\n\n\n\n\n\nNo matching items\n\n Back to top"
+    "text": "Order By\n       Default\n         \n          Title\n        \n         \n          Date - Oldest\n        \n         \n          Date - Newest\n        \n         \n          Author\n        \n         \n          Modified - Oldest\n        \n         \n          Modified - Newest\n        \n     \n  \n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\nCreating and Sharing a Self-Contained Quarto Document in SharePoint/Teams\n\n\n\n\n\n\nR\n\n\nR Tutorial\n\n\nQuarto\n\n\nQuarto Tutorial\n\n\nSharepoint\n\n\nTeams\n\n\n\n\n\n\n\n\n\nJul 17, 2024\n\n\nKishore Kumar Jagadeesan\n\n\n6 min\n\n\nJan 1, 2027\n\n\n\n\n\n\n\n\n\n\n\n\nCreating Interactive Maps with R: A Beginner’s Guide Using ggplot2 and leaflet\n\n\n\n\n\n\nR\n\n\nR Tutorial\n\n\nMaps\n\n\nggplot\n\n\nleaflet\n\n\ntidyverse\n\n\nenvironmental monitoring\n\n\n\n\n\n\n\n\n\nJul 11, 2024\n\n\nKishore Kumar Jagadeesan\n\n\n13 min\n\n\nJan 1, 2027\n\n\n\n\n\n\nNo matching items\n\n Back to top"
   },
   {
     "objectID": "tutorials/2024-07-17-quartotutorial-sharepoint-01/index.html",
