@@ -23,7 +23,7 @@ about:
 
 <!-- ::: {.small-text} -->
 
-Hello! I’m Kishore Kumar Jagadeesan, an analytical chemist and data scientist with 15+ years of experience bridging laboratory science, environmental monitoring and data. I currently work as Data Manager for Continuous Water Quality Monitoring at Thames Water, where I focus on water quality data, environmental monitoring and making complex data understandable and useful. Previously, I was a Postdoctoral Research Associate at the University of Bath, researching wastewater-based epidemiology, pharmaceuticals in the environment and open research tools for public health. Feel free to explore my website to learn more!
+Hello! I’m Kishore Kumar Jagadeesan, an analytical chemist and data scientist with 15+ years of experience bridging laboratory science, environmental monitoring and data. I currently work as Data Manager at Thames Water, where I focus on water quality data, environmental monitoring and making complex data understandable and useful. Previously, I was a Postdoctoral Research Associate at the University of Bath, researching wastewater-based epidemiology, pharmaceuticals in the environment and open research tools for public health. Feel free to explore my website to learn more!
 
 [ORCID: 0000-0003-0916-256X](https://orcid.org/0000-0003-0916-256X)
 
