@@ -1,6 +1,6 @@
 ---
 title: "About Me"
-description: "About Kishore Kumar Jagadeesan — Data Manager for Continuous Water Quality Monitoring at Thames Water, previously Postdoctoral Research Associate at the University of Bath; analytical chemistry, wastewater-based epidemiology and open research tools."
+description: "About Kishore Kumar Jagadeesan — Data Manager at Thames Water, previously Postdoctoral Research Associate at the University of Bath; analytical chemistry, wastewater-based epidemiology and open research tools."
 about:
   template: trestles
   image: images/kishore_round.png
@@ -21,7 +21,7 @@ about:
 
 ## About me
 
-Hello! I’m Kishore Jagadeesan, an analytical chemist and data scientist currently working as Data Manager for Continuous Water Quality Monitoring at Thames Water. Previously, I was a Postdoctoral Research Associate at the Department of Chemistry, [University of Bath](https://researchportal.bath.ac.uk/en/persons/kishore-jagadeesan), UK. I’m passionate about the environment, water quality, and public health.
+Hello! I’m Kishore Jagadeesan, an analytical chemist and data scientist currently working as Data Manager at Thames Water. Previously, I was a Postdoctoral Research Associate at the Department of Chemistry, [University of Bath](https://researchportal.bath.ac.uk/en/persons/kishore-jagadeesan), UK. I’m passionate about the environment, water quality, and public health.
 
 My work has primarily involved developing research tools for statistical analysis and visualization of massive datasets across many disciplines. I’m highly proficient in coding with R and HTML. One of my notable contributions is the development of `PERK`, an R/Shiny application tool that predicts and visualizes environmental concentration and risk using pharmaceutical prescription data collected at fine spatial resolution. PERK was a shortlisted runner-up in the Widening Reach category of the [GW4 Open Research Prize 2025](https://gw4.ac.uk/news/gw4-open-research-prize-2025-winners-announced/) and is featured in a University of Bath case study on [building open-access tools to monitor pharmaceuticals' impact in aquatic environments](https://www.bath.ac.uk/case-studies/building-open-access-tools-to-monitor-pharmaceuticals-impact-in-the-aquatic-environments/).
 
@@ -30,12 +30,6 @@ I’m always excited to connect with others who share similar interests. I’m a
 For more information on my past work and contributions, feel free to explore my website and my GitHub profile. Thank you for visiting!
 
 [ORCID: 0000-0003-0916-256X](https://orcid.org/0000-0003-0916-256X)
-
-## Current work
-
-At Thames Water, I work on continuous water quality monitoring data — how it is collected, validated, governed and visualised — and on translating regulatory and technical requirements into reliable, transparent data products. My interests span environmental monitoring, data governance, data visualisation and digital transformation in the water sector.
-
-Alongside my industry role, I continue to collaborate with the academic community on wastewater-based epidemiology and open tools for environmental and public health research.
 
 ## Achievements
 
@@ -52,6 +46,7 @@ R and R/Shiny · mass spectrometry · wastewater-based epidemiology · data visu
 
  * Analytical Chemistry
  * R programming
+ * Python programming 
  * Public health
  * Environmental Monitoring
  * AI
