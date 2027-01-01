@@ -1,6 +1,6 @@
 ---
 title: "Home"
-description: "Kishore Kumar Jagadeesan — analytical chemist and data scientist working on continuous water quality monitoring at Thames Water, previously wastewater-based epidemiology research at the University of Bath."
+description: "Kishore Kumar Jagadeesan — Data Manager at Thames Water, previously wastewater-based epidemiology research at the University of Bath."
 image: images/kishore_round.png
 toc: false
 about:
